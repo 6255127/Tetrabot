@@ -1,0 +1,23 @@
+﻿#,Item,Qty,Unit price (USD),Line total (USD),Link
+1,Arduino Uno R3 + USB-B cable,1,11,11,https://www.amazon.com/s?k=Arduino+Uno+R3+with+USB+cable
+2,PCA9685 16-channel servo driver (I2C),1,5,5,https://www.amazon.com/s?k=PCA9685+16+channel+servo+driver+module
+3,MG90S metal gear micro servo,8,3,24,https://www.amazon.com/s?k=MG90S+metal+gear+micro+servo
+4,5V 5A buck converter module (XL4015),1,4,4,https://www.amazon.com/s?k=XL4015+5A+DC+DC+buck+converter+module
+5,ACS712 20A current sensor module,1,3.5,3.5,https://www.amazon.com/s?k=ACS712+20A+current+sensor+module
+6,2S 18650 battery holder with leads,1,2.5,2.5,https://www.amazon.com/s?k=2S+18650+battery+holder+with+wires
+7,"18650 Li-ion cell, 10A+",2,5,10,https://www.amazon.com/s?k=18650+30Q+battery
+8,Inline fuse holder + 5A blade fuses,1,3,3,https://www.amazon.com/s?k=inline+blade+fuse+holder+5A+fuse
+9,Rocker switch 6A+,1,1.5,1.5,https://www.amazon.com/s?k=rocker+switch+10A+12V
+10,XT30 connector pair with wire,1,2.5,2.5,https://www.amazon.com/s?k=XT30+connector+pair+with+wire
+11,Electrolytic cap 1000uF 16V,1,0.6,0.6,https://www.amazon.com/s?k=1000uF+16V+electrolytic+capacitor
+12,Resistor 100k 1/4W,1,0.1,0.1,https://www.amazon.com/s?k=100k+ohm+resistor+1%2F4W
+13,Resistor 33k 1/4W,1,0.1,0.1,https://www.amazon.com/s?k=33k+ohm+resistor+1%2F4W
+14,Wago lever connectors (GND / VBAT joins),1,6,6,https://www.amazon.com/s?k=Wago+221+lever+nuts+assortment
+15,Dupont jumper wires female-female (pack),1,3,3,https://www.amazon.com/s?k=dupont+jumper+wires+female+to+female
+16,Silicone wire 20AWG red + black (spool),1,7,7,https://www.amazon.com/s?k=20AWG+silicone+wire+red+black
+17,Heat shrink tube assortment,1,4,4,https://www.amazon.com/s?k=heat+shrink+tubing+assortment
+18,M3 standoff + screw kit (need 8),1,7,7,https://www.amazon.com/s?k=M3+standoff+screw+kit
+19,M2 screw + nut kit (need about 24),1,6,6,https://www.amazon.com/s?k=M2+screw+nut+assortment
+20,Velcro strap for battery,1,2,2,https://www.amazon.com/s?k=velcro+strap+20cm
+21,"3D printed parts: 4 blades, 4 brackets, body plate (filament)",1,3,3,"print yourself, filament only"
+,"TOTAL,",,,105.79999999999998,
