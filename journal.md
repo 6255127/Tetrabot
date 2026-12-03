@@ -3,7 +3,7 @@ title: "Tetrabot"
 github: "https://github.com/6255127/Tetrabot"
 description: "A walking robot with 4 legs."
 created_at: "2026-11-01"
-total_time: "15h"
+total_time: "16h"
 ---
 
 # Tetrabot Journal
@@ -218,5 +218,19 @@ Then I compiled all the different manufacturing files and organised them in my r
 
 After working for so many hours on this project when i was about to ship and i was checking princes for different components i found that just the PCB costs more then 150 USD which is ludicrous and is not possible. S o i made a alternate circuit with Arduino Uno and servo driver. i wasted so many hours designing this PCB  so i am still including it in the repo but in V1 folder and  i am going to follow the Arduino Uno Circuit diagram. I also tweaked the firmware for Arduino Uno 
 ![](https://fabricate.hackclub-assets.com/1bf3efe21693a576b5c3009a4b8f5188d2f76fdc478489e97492584d7a005836/image-png/image.png)
+
+**Total time spent: 1h**
+
+# December 3, 2026: Some fixes
+<!-- fabricate:entry 4519 -->
+
+I had to mount my pcb on the pcb but the PCB was too big so i had to do the layout and routing again
+
+![](https://fabricate.hackclub-assets.com/ee1ab09b400c53f6b1fdaa9d11eec128b64be92a0685c76d98414a439f1cdfb1/image-png/Screenshot%202026-12-03%20143500.png)
+
+![](https://fabricate.hackclub-assets.com/6e671bf529fcf4be6a89280ec4ef40b2c5197f6a24b57b44ff1c3d22a9445e8c/image-png/Screenshot%202026-12-03%20143513.png)
+This time the routing was way trickier bcz there was way less space. After that i replaced the old PCB with the new one and in the 3D design i added two mounting holes they are off centred i know but that was the best i could do bcz the PCB was already really cramped and i also made the bracket and legs a bit thicker and added fillet to all parts. The PCB is going to be mounted using a nut and bolt not a screw. 
+![](https://fabricate.hackclub-assets.com/e3558b2f5f724017e337c7e377c55a28496dae98027679fb61be7abb408e63fe/image-png/Screenshot%202026-12-03%20150351.png)
+![](https://fabricate.hackclub-assets.com/6e26e59842716dd2b2720c563651714098e19eb1a40b1beb0d1d8671f003e0b7/image-png/Screenshot%202026-12-03%20150354.png)
 
 **Total time spent: 1h**
