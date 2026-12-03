@@ -3,7 +3,7 @@ title: "Tetrabot"
 github: "https://github.com/6255127/Tetrabot"
 description: "A walking robot with 4 legs."
 created_at: "2026-11-01"
-total_time: "16h"
+total_time: "17h"
 ---
 
 # Tetrabot Journal
@@ -232,5 +232,14 @@ I had to mount my pcb on the pcb but the PCB was too big so i had to do the layo
 This time the routing was way trickier bcz there was way less space. After that i replaced the old PCB with the new one and in the 3D design i added two mounting holes they are off centred i know but that was the best i could do bcz the PCB was already really cramped and i also made the bracket and legs a bit thicker and added fillet to all parts. The PCB is going to be mounted using a nut and bolt not a screw. 
 ![](https://fabricate.hackclub-assets.com/e3558b2f5f724017e337c7e377c55a28496dae98027679fb61be7abb408e63fe/image-png/Screenshot%202026-12-03%20150351.png)
 ![](https://fabricate.hackclub-assets.com/6e26e59842716dd2b2720c563651714098e19eb1a40b1beb0d1d8671f003e0b7/image-png/Screenshot%202026-12-03%20150354.png)
+
+**Total time spent: 1h**
+
+# December 3, 2026 (entry 2): Fixes
+<!-- fabricate:entry 4557 -->
+
+Added extra supports to the bracket, i tried adding fillets first but did not work so i first added extra support and smoothed out it using fillets.
+![](https://fabricate.hackclub-assets.com/4113c6816643704ab39a0309829afdacd6b9326067f4cb245bf5d23216b070ef/image-png/Screenshot%202026-12-03%20194637.png)
+and updated the cart also, if i used PCB then i would need 20USD  since i am using Arduino UNO i would only need servo driver
 
 **Total time spent: 1h**
