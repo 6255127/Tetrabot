@@ -31,7 +31,7 @@ of freedom due to lack of mobility  but it would be a fun experiment.
  
 Main parts: ESP32-S2 Mini (LOLIN), AP63205 logic buck, Pololu D24V50F5 servo buck, AO4407A P-FETs, INA219 current monitor, 6A PTC fuse, XT30 battery connector.
  
-Before ordering boards: check the S2 Mini footprint and pad numbers, the servo buck module pinout and the XT30 pad polarity.
+
  <img width="637" height="472" alt="Screenshot 2026-11-26 134826" src="https://github.com/user-attachments/assets/239242b2-2512-44cf-a9f2-089c6ea80879" />
 <img width="697" height="504" alt="Screenshot 2026-11-26 134815" src="https://github.com/user-attachments/assets/5a1a67fa-39d8-4028-97ea-27db3afc312a" />
 <img width="924" height="630" alt="Screenshot 2026-11-26 134734" src="https://github.com/user-attachments/assets/7d443870-28cc-4bbf-8df4-81e108ade3ca" />
