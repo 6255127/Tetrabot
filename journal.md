@@ -3,7 +3,7 @@ title: "Tetrabot"
 github: "https://github.com/6255127/Tetrabot"
 description: "A walking robot with 4 legs."
 created_at: "2026-11-01"
-total_time: "17h"
+total_time: "17h 6m"
 ---
 
 # Tetrabot Journal
@@ -243,3 +243,13 @@ Added extra supports to the bracket, i tried adding fillets first but did not wo
 and updated the cart also, if i used PCB then i would need 20USD  since i am using Arduino UNO i would only need servo driver
 
 **Total time spent: 1h**
+
+# December 15, 2026: Some changes
+<!-- fabricate:entry 6403 -->
+
+So , initially i was planning to use my custom pcb for this project but then i searched for the cost and found that its too expensive and if i use a PCB  my whole budget would go towards it so i decided to use a Arduino UNO and servo driver. My bad for not including the screenshots i think i  forgot. Total would be 8usd for driver and 12usd for the 3d print from print legion
+
+![](https://fabricate.hackclub-assets.com/1df996a9e6c37011b9162fe595cabf56b23f9ff5bc78dbe1f3b210db414751b8/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/1c3d66e192b4f8e756e7d82dd4a90e4b7fa17a00c067286bc8fa156d33dc0bc5/image-png/Screenshot%202026-11-27%20094205.png)
+
+**Total time spent: 6m**
