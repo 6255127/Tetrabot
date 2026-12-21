@@ -3,7 +3,7 @@ title: "Tetrabot"
 github: "https://github.com/6255127/Tetrabot"
 description: "A walking robot with 4 legs."
 created_at: "2026-11-01"
-total_time: "17h 6m"
+total_time: "17h 12m"
 ---
 
 # Tetrabot Journal
@@ -251,5 +251,14 @@ So , initially i was planning to use my custom pcb for this project but then i s
 
 ![](https://fabricate.hackclub-assets.com/1df996a9e6c37011b9162fe595cabf56b23f9ff5bc78dbe1f3b210db414751b8/image-png/image.png)
 ![](https://fabricate.hackclub-assets.com/1c3d66e192b4f8e756e7d82dd4a90e4b7fa17a00c067286bc8fa156d33dc0bc5/image-png/Screenshot%202026-11-27%20094205.png)
+
+**Total time spent: 6m**
+
+# December 21, 2026: BOM fixes
+<!-- fabricate:entry 7283 -->
+
+I updated the BOM and only considered the cost of item i need to purchase and need a grant for and i added a ownership column in it, Total of the items i need now is around 28usd
+
+![](https://fabricate.hackclub-assets.com/0393b928410c4c8e4e9a5a9908527ce7976b3de15b6e8b66e5a2309ad6d6a9e4/image-png/image.png)
 
 **Total time spent: 6m**
