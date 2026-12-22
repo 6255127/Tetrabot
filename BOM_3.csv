@@ -1,6 +1,6 @@
 #,Item,Qty,Unit price (USD),Line total (USD),Link,Owned?
 1,Arduino Uno R3 + USB-B cable,1,0,0,https://www.amazon.com/s?k=Arduino+Uno+R3+with+USB+cable,Yes
-2,PCA9685 16-channel servo driver (I2C),1,12,12,https://www.amazon.com/s?k=PCA9685+16+channel+servo+driver+module,No
+2,PCA9685 16-channel servo driver (I2C),1,12,12,https://ar.aliexpress.com/item/1005009280183172.html?spm=a2g0o.cart.0.0.ab2338daQMMIUg&mp=1&pdp_npi=6%40dis%21QAR%21QAR+13.61%21QAR+8.17%21%21QAR+8.17%21%21%21%402101364a17979254510508928e0da7%2112000048593707524%21ct%21QA%216227903639%21%211%210%21&gatewayAdapt=glo2ara,No
 3,MG90S metal gear micro servo,8,0,0,https://www.amazon.com/s?k=MG90S+metal+gear+micro+servo,Yes
 4,5V 5A buck converter module (XL4015),1,0,0,https://www.amazon.com/s?k=XL4015+5A+DC+DC+buck+converter+module,Yes
 5,ACS712 20A current sensor module,1,0,0,https://www.amazon.com/s?k=ACS712+20A+current+sensor+module,Yes
