@@ -10,8 +10,11 @@ const int PIN_CUR = A1;    // ACS712 output
 
 // servo number = channel on the PCA9685
 // legs: FL(0,1) FR(2,3) BL(4,5) BR(6,7) -> hip, knee
-// 1 = servo is mounted mirrored (right side), change after testing
-const bool FLIP[8] = {0, 0, 1, 1, 0, 0, 1, 1};
+// Bigger angle = hip: the foot goes to the front, knee: the foot goes out and up.
+// 1 = this servo has to turn the other way for that. Read from the CAD assembly:
+// left and right hips are mirrored, and the knee brackets are mirrored on FR and BL.
+// Test in the air: "S 0 110" (hips 0 2 4 6), "S 1 130" (knees 1 3 5 7).
+const bool FLIP[8] = {1, 1, 0, 0, 1, 0, 0, 1};
 
 const int US_MIN = 500, US_MAX = 2400;   // MG90S pulse range
 const float HIP_AMP = 25;                // degrees
@@ -57,7 +60,7 @@ void enableServos(bool on) {
 }
 
 // simple trot, diagonal legs move together
-// directions are a guess, check them on the real robot!
+// directions come from FLIP, see the test above it
 void runGait() {
   float t = (millis() - gaitStart) / 1000.0 * speedHz * 2 * PI;
   for (int leg = 0; leg < 4; leg++) {
