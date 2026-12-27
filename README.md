@@ -81,7 +81,7 @@ python tetrabot_app.py
 ```
  
 5. Pick the COM port, press connect and wait about 2 seconds (the Uno resets when the app connects).
-6. Test with the robot held in the air. Tick "servo power", move one slider at a time, then try the gait buttons.
+6. Test with the robot held in the air. Tick "servo power", move one slider at a time, then try the gait buttons. Hip sliders up: the foot goes to the front. Knee sliders up: the foot goes out and up. If one goes the wrong way, change its number in `FLIP` in the sketch.
 The app also works with no robot plugged in. It just moves the 3D model.
  
 ## Serial commands
